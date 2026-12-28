@@ -1,0 +1,30 @@
+<?php
+
+namespace App\View\Components;
+
+use App\Models\Chatting;
+use App\Traits\ChatTrait;
+use App\Traits\RouteTrait;
+use Closure;
+use Illuminate\Contracts\View\View;
+use Illuminate\View\Component;
+
+class OutgoingMessage extends Component
+{
+    use RouteTrait, ChatTrait;
+    /**
+     * Create a new component instance.
+     */
+    public function __construct(public Chatting $message, public string $currentUserType)
+    {
+    }
+
+    /**
+     * Get the view / contents that represent the component.
+     */
+    public function render(): View|Closure|string
+    {
+        return view('components.outgoing-message');
+    }
+  
+}

@@ -1,0 +1,30 @@
+<?php
+
+return [
+    'home' => 'Shop smarter and healthier with our curated collection of trusted products from local producers. Join our vibrant community today and discover fresh, sustainable goods!',
+    'product_list' => 'Shop smarter and healthier with our curated collection of trusted products from local producers. Join our vibrant community today and discover fresh, sustainable goods!',
+    'event_list' => 'Join our vibrant community at exciting local events, workshops, and gatherings! Connect with like-minded people, learn new skills, and create lasting memories together.',
+    'event_details' => 'Be part of :name on :date at :time in :location. Learn, connect, and celebrate with your community in a unique experience.',
+    'event_community' => 'Join our growing community! Take part in local events, workshops, and gatherings. Meet neighbors, learn skills, and have fun.',
+    'event_networking' => 'Network and grow at our events. Meet local entrepreneurs, farmers, and passionate people. Build meaningful connections.',
+    'event_learning' => 'Expand your knowledge with expert-led workshops. Learn farming, sustainability, and new skills at our educational events.',
+    'vendor_list' => 'Shop smarter and healthier with our curated collection of trusted vendors and local producers. Join our vibrant community today and discover fresh, sustainable goods!',
+    'vendor_list_title' => 'Discover trusted producers and vendors offering high-quality products. Shop directly from reliable sellers.',
+    'vendor_details' => 'Shop smarter and healthier with :name - our trusted local producer offering fresh, sustainable goods. Join our vibrant community today and discover quality products!',
+    'shop_faq' => 'Have questions? Explore our FAQ to find clear answers about shopping, vendors, and events on our platform.',
+    'shop_custom_page' => 'Know more about :title and discover details, insights, and valuable information tailored to your shopping journey.',
+    'shop_products' => 'Explore the curated collection of high-quality products offered by :name. Shop confidently from trusted sellers.',
+    'shop_overview' => 'Discover :name — explore their products, ratings, and reviews. Shop directly from reliable sellers you can trust.',
+    'product_category' => 'Shop smarter and healthier with our curated collection of trusted :brand products from local producers. Join our vibrant community today and discover fresh, sustainable goods!',
+    'product_index' => 'Browse a wide range of products from various trusted vendors on :name. Shop smart, safe, and with confidence.',
+    'shop_pages_title' => ':name - :page | Visit Now for Quality Products',
+    'shop_pages_description' => 'Check out the :page section of :name. Explore products, reviews, and details that make shopping simple and trustworthy.',
+    'account_order_description'=>'View and manage your orders. Check status, track shipments, and view order history.',
+    'vendor_description'=>'Discover top-rated vendors and sellers. Find trusted suppliers offering quality products and services.',
+    'posts' => 'Join our vibrant community and discover engaging posts, stories, and updates from local producers and community members. Connect, share, and stay informed!',
+    'vendor_registration' => 'Join our platform as a producer and connect directly with buyers who value fresh, local products. Start your journey to reach customers and grow your farm business today.',
+    'vendor_login' => 'Access your producer dashboard to manage your farm products, orders, and grow your agricultural business. Sign in to continue your journey with our platform.',
+    'customer_login' => 'Sign in to your account and discover fresh, local products from trusted producers. Access your personalized shopping experience and connect with your community.',
+    'customer_signup' => 'Join our community and discover fresh, local products from trusted producers. Create your account to start shopping sustainably and supporting local farmers.',
+];
+

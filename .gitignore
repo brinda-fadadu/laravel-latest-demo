@@ -1,0 +1,37 @@
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/storage/app/*
+/storage/framework/*
+/storage/cache/*
+/vendor
+/resources/views/vendor/
+/public/assets/vendor/*
+.vscode
+.idea
+.env
+.env.backup
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+composer-setup.php
+.DS_Store
+/storage/debugbar
+storage/logs/laravel.log
+/.scribe
+/public/docs
+composer.json
+composer.lock
+# windsurf rules
+.windsurfrules
+Dockerfile
+docker-compose.yml
+docker/certs
+/public/storage/*
+
+# Secrets file
+GITHUB_SECRETS.txt
+.composer

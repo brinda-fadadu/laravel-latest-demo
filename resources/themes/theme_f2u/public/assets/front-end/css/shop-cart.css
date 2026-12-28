@@ -1,0 +1,417 @@
+.view_border {
+    /* margin-top: -20px; */
+    border-top: 2px solid #e3e9ef;
+    margin-bottom: 20px;
+}
+
+.cart_information {
+    background: white;
+    border-radius: 9px;
+    padding: 16px;
+}
+
+.cart_total {
+    background: #ffffff 0% 0% no-repeat padding-box;
+    border-radius: 9px;
+    padding: 16px;
+}
+
+.cart_title {
+    font-weight: 400 !important;
+    font-size: 16px;
+}
+
+.cart_value {
+    font-weight: 600 !important;
+    font-size: 16px;
+}
+
+.deal-title {
+    font-weight: 400 !important;
+    font-size: 13px !important;
+}
+
+.cart_information .cart_item {
+    box-shadow: 0px 3px 6px #0000000d;
+    border-radius: 3px;
+}
+
+.media {
+}
+
+.media-header {
+    min-height: 115px;
+    padding-right: 8px;
+    padding-left: 8px;
+}
+
+.media-body {
+    min-height: 115px;
+}
+
+.cart_product .product-title {
+    font-weight: 400 !important;
+    font-size: 16px !important;
+    position: relative;
+    display: inline-block;
+    word-wrap: break-word;
+    overflow: hidden;
+    max-height: 2.4em; /* (Number of lines you want visible) * (line-height) */
+    line-height: 1.2em;
+}
+
+.cart_product .text-muted {
+    font-weight: 400 !important;
+    font-size: 12px;
+    color: #6a6a6a !important;
+}
+
+.cart_product .text-accent {
+    font-weight: 400 !important;
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    .view_border {
+        margin: 10px 0px;
+        border-top: 2px solid #e2f0ff !important;
+    }
+
+    .cart_information {
+        border: none;
+        border-radius: 0;
+        padding: 0;
+    }
+}
+
+/* Mobile Responsive Styles for Cart */
+@media (max-width: 991.98px) {
+    /* Keep table visible on mobile with responsive styling - no scrollbar */
+    .table-responsive {
+        overflow-x: visible;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    /* Hide table header on mobile for cleaner look */
+    .d-lg-table-header-group {
+        display: none !important;
+    }
+
+    /* Style table rows for mobile */
+    .__cart-table tbody tr {
+        display: block;
+        border: 1px solid #e9ecef;
+        border-radius: 8px;
+        margin-bottom: 16px;
+        padding: 16px;
+        background: #fff;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    /* Style table cells for mobile */
+    .__cart-table tbody td {
+        display: block;
+        border: none;
+        padding: 8px 0;
+        text-align: left;
+    }
+
+    /* Product column styling for mobile */
+    .__cart-table tbody td:first-child {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 12px;
+    }
+
+    /* Product image styling */
+    .__cart-table tbody td:first-child img {
+        width: 80px;
+        height: 80px;
+        object-fit: cover;
+        border-radius: 6px;
+        flex-shrink: 0;
+    }
+
+    /* Product details styling */
+    .__cart-table tbody td:first-child .product-details {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .__cart-table tbody td:first-child .product-name {
+        font-size: 14px;
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 4px;
+        line-height: 1.4;
+    }
+
+    .__cart-table tbody td:first-child .product-price {
+        font-size: 16px;
+        font-weight: 700;
+        color: #007bff;
+    }
+
+    /* Unit price column styling */
+    .__cart-table tbody td:nth-child(2) {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 14px;
+        font-weight: 500;
+    }
+
+    .__cart-table tbody td:nth-child(2):before {
+        content: "Unit Price: ";
+        font-weight: 600;
+        color: #666;
+    }
+
+    /* Quantity column styling */
+    .__cart-table tbody td:nth-child(3) {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 14px;
+        font-weight: 500;
+    }
+
+    .__cart-table tbody td:nth-child(3):before {
+        content: "Quantity: ";
+        font-weight: 600;
+        color: #666;
+    }
+
+    /* Total column styling */
+    .__cart-table tbody td:last-child {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 16px;
+        font-weight: 700;
+        color: #007bff;
+        border-top: 1px solid #e9ecef;
+        padding-top: 12px;
+        margin-top: 8px;
+    }
+
+    .__cart-table tbody td:last-child:before {
+        content: "Total: ";
+        font-weight: 600;
+        color: #333;
+    }
+
+    /* Mobile-friendly buttons in table */
+    .__cart-table .btn {
+        font-size: 12px;
+        padding: 6px 12px;
+        border-radius: 4px;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Mobile-friendly form controls in table */
+    .__cart-table .form-control {
+        font-size: 14px;
+        padding: 6px 8px;
+        width: 60px;
+        text-align: center;
+    }
+
+    /* Ensure table fits within viewport without horizontal scroll */
+    .__cart-table {
+        width: 100%;
+        max-width: 100%;
+        table-layout: fixed;
+    }
+
+    /* Prevent any horizontal overflow */
+    .__cart-table tbody tr {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Ensure all content fits within the card */
+    .__cart-table tbody td {
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        max-width: 100%;
+    }
+
+    /* Make sure product details don't overflow */
+    .__cart-table tbody td:first-child {
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    /* Ensure product name doesn't cause overflow */
+    .__cart-table tbody td:first-child .product-name {
+        word-break: break-word;
+        hyphens: auto;
+    }
+
+    /* Order Summary Mobile Improvements */
+    .order-summery-aside {
+        position: sticky;
+        top: 20px;
+        z-index: 10;
+    }
+
+    .__cart-total {
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        padding: 20px;
+    }
+
+    /* Form Improvements */
+    .form-control {
+        font-size: 16px !important; /* Prevents zoom on iOS */
+    }
+
+    textarea.form-control {
+        resize: vertical;
+        min-height: 80px;
+    }
+
+    /* Button Improvements */
+    .btn {
+        font-size: 16px;
+        padding: 12px 24px;
+        border-radius: 6px;
+        font-weight: 600;
+        transition: all 0.2s ease;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Specific styling for coupon apply button */
+    #apply-coupon-code {
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        white-space: nowrap;
+    }
+
+    .btn--primary {
+        background: #007bff;
+        border-color: #007bff;
+    }
+
+    .btn--primary:hover {
+        background: #0056b3;
+        border-color: #0056b3;
+        transform: translateY(-1px);
+    }
+
+    /* Sticky Bottom Bar */
+    .bottom-sticky3 {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        border-top: 1px solid #e9ecef;
+        box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+    }
+
+    /* Add padding to body when sticky bottom is present */
+    body.has-sticky-bottom {
+        padding-bottom: 100px;
+    }
+}
+
+/* Tablet and small desktop improvements */
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .__cart-table tbody tr {
+        padding: 20px;
+    }
+
+    .__cart-table tbody td:first-child img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .__cart-table tbody td:first-child .product-name {
+        font-size: 16px;
+    }
+
+    .__cart-table tbody td:first-child .product-price {
+        font-size: 18px;
+    }
+}
+
+/* Large mobile devices */
+@media (max-width: 575.98px) {
+    .container-fluid {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    /* Smaller product images for very small screens */
+    .__cart-table tbody td:first-child img {
+        width: 60px;
+        height: 60px;
+    }
+
+    /* Smaller text for very small screens */
+    .__cart-table tbody td:first-child .product-name {
+        font-size: 12px;
+    }
+
+    .__cart-table tbody td:first-child .product-price {
+        font-size: 14px;
+    }
+
+    /* Smaller buttons for very small screens */
+    .__cart-table .btn {
+        font-size: 10px;
+        padding: 4px 8px;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Ensure apply button is centered on small screens */
+    #apply-coupon-code {
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        white-space: nowrap;
+    }
+
+    /* Smaller form controls */
+    .__cart-table .form-control {
+        font-size: 12px;
+        padding: 4px 6px;
+        width: 50px;
+    }
+
+    /* Reduce padding for very small screens */
+    .__cart-table tbody tr {
+        padding: 12px;
+        margin-bottom: 12px;
+    }
+
+    /* Smaller font sizes for labels */
+    .__cart-table tbody td:nth-child(2):before,
+    .__cart-table tbody td:nth-child(3):before,
+    .__cart-table tbody td:last-child:before {
+        font-size: 12px;
+    }
+
+    .__cart-table tbody td:nth-child(2),
+    .__cart-table tbody td:nth-child(3),
+    .__cart-table tbody td:last-child {
+        font-size: 12px;
+    }
+}
